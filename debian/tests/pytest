@@ -1,0 +1,13 @@
+#!/bin/sh
+
+set -efu
+
+pys="$(py3versions -s 2> /dev/null)"
+
+cp -a tests tox.ini "$AUTOPKGTEST_TMP"
+cd "$AUTOPKGTEST_TMP"
+
+for py in $pys; do
+	echo "=== $py ==="
+        $py -m pytest  -v 2>&1
+done

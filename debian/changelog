@@ -1,0 +1,5 @@
+python-crypt-r (3.13.1-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #1092770)
+
+ -- Bo YU <tsu.yubo@gmail.com>  Sat, 11 Jan 2025 23:53:02 +0800
